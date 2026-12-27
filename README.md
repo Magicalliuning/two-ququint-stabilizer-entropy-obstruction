@@ -22,3 +22,18 @@ AI assistants contributed to script implementation, literature checks, and manus
 ## License
 
 MIT License — see `LICENSE`.
+
+## 2026-12-27 Update: Extended Clifford Stabilizer & 5-adic Obstructions (`stabilizer_and_5adic_20261227/`)
+
+The general unconstrained conjecture ($P \ge 49/625$ for all normalized $\psi \in \mathbb{C}^{25}$) remains **OPEN** (free orbits and part of the order-2 stabilizer branch remain unresolved; no full-problem Lean 4 proof).
+
+Verified partial theorems added (excluding large tarballs; staged `5adic/residue11.py` line-27 `assert` replaced with explicit `ValueError` so `python3 -O` cannot skip the check):
+- **Nontrivial extended Clifford stabilizer (order $> 1$):** $P > 76950999/10^9 > 1/13$, ruling out all completely flat states ($|\chi_{u,v}|^2 = 1/26$ for all non-origin $(u,v)$).
+- **Stabilizer order $\ge 3$:** $P \ge 49/625$, with equality precisely on two cubic-phase orbits ($117{,}000{,}000$ rays).
+- **5-adic local analysis (`5adic/`):** rank-15 exclusions restricted to ramification $e = v(\omega - 1) \in \{3, 5, 7\}$.
+
+**Mandatory Prior-Art Attribution:** T. Correia (`doi:10.5281/zenodo.25349492`, 2026-12-17), `aiXiv:2612.03144`, Knipfer et al. (`arXiv:2607.07197`), upstream OMA support-size PRs `#373953`–`#384444` (disjoint from our stabilizer-order theorems), and the author's earlier public gists on parity/antiunitary/flat-endpoint bounds.
+
+See the [symmetry results](stabilizer_and_5adic_20261227/relay/RESULTS.md) and [5-adic report](stabilizer_and_5adic_20261227/5adic/RESULT.md) for hypotheses and exclusions. The scripts still use assertions elsewhere. Run them with assertions enabled. Some data and execution logs referenced in the reports are outside this snapshot.
+
+Check the files distributed in this update with `(cd stabilizer_and_5adic_20261227 && shasum -a 256 -c SHA256SUMS.txt)`.
