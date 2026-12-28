@@ -1,0 +1,129 @@
+{
+  "lean": "4.33.1",
+  "leanCommit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "proofs": [
+    {
+      "id": "two-directions",
+      "directory": "src",
+      "sources": [
+        {
+          "file": "Statement.lean",
+          "sha256": "031f77f57177434dbbc425e4bdb180acd21ab06d6f999abbdcecc707fa1040ad"
+        },
+        {
+          "file": "Fourier.lean",
+          "sha256": "8a81ac675c0e1b4a88cb0f503f0983d13ac483c8e52801d5db8a2152adcdd51a"
+        },
+        {
+          "file": "Plane.lean",
+          "sha256": "9a90e9212e57837325ccc93452b7b5db1f1d53b28d07b474858f80fb96941787"
+        },
+        {
+          "file": "Weyl.lean",
+          "sha256": "ea4697dbc10e7580c107dfdcea397d4a3114a928b69d73caa4edf9ae9c1db285"
+        },
+        {
+          "file": "Coordinates.lean",
+          "sha256": "a0ae52785b7283efd3ba7f0f27b52aba266644f5dba3210a6220e038da7d9487"
+        },
+        {
+          "file": "PhaseLaw.lean",
+          "sha256": "d5e40b2016b948a10cce58a1a443f54bf30755bc12e5ca36f23c19f84ee3e284"
+        },
+        {
+          "file": "Reflection.lean",
+          "sha256": "84631fe061286c66745e93c1e07ffd5a345bf846866d97700caf25f11fd04ba3"
+        },
+        {
+          "file": "Parameters.lean",
+          "sha256": "0743b92a13b5402f412a0b0fddaaa80b7319a17888e992472e7487e2e71e6236"
+        },
+        {
+          "file": "Cayley.lean",
+          "sha256": "01e3af3ff8bb5a5edd6b9c2c3d6de72642551a0089b36880ba99346e0c9f6d15"
+        },
+        {
+          "file": "Minors.lean",
+          "sha256": "618b2165284930f0da8ad93cfe6c037b4f26979438f917692aa96d363c93ad3c"
+        },
+        {
+          "file": "Comparison.lean",
+          "sha256": "52f234aada833ef92907a579fb45fc16677e61b2f3d88b92caeb4e98d1147165"
+        },
+        {
+          "file": "Dilation.lean",
+          "sha256": "6a0cb8caf4de4ac9f4b42a962e45c82fc854cb5da7d417bf2d96abb505eea207"
+        },
+        {
+          "file": "Mirror.lean",
+          "sha256": "0810b84c3f15d4fe35b85e0952feadeed70a9c1a25eea10fbdbda0a47088902d"
+        },
+        {
+          "file": "TimePlane.lean",
+          "sha256": "01dac03426659df7164f89b7ce16e694b960e7514fc50effd0dc58a9df60749a"
+        },
+        {
+          "file": "Opposite.lean",
+          "sha256": "9d4f85cb5e118854c5fad5b8011848e7ea0509b2a9f609cd53e3055415c606b8"
+        },
+        {
+          "file": "Singular.lean",
+          "sha256": "1f46adb44573947d91ec09fb86b6f68209de82094a6a1d3f7ff182c6d271d46c"
+        },
+        {
+          "file": "Realization.lean",
+          "sha256": "ee3684a39c951bf11932e957083f0e6f18f8c712d242f6f92cd498081e37d62b"
+        },
+        {
+          "file": "RowParseval.lean",
+          "sha256": "0d53e4e75e48012a127ac7ccbc286561b8d1af6e2bf5260bfc9bcb468123ed0f"
+        },
+        {
+          "file": "FrameExistence.lean",
+          "sha256": "b2ca536d26d70aef9e470a21dfa31c2f88b1ea8db1cc9866ad927642ae5ccf73"
+        },
+        {
+          "file": "WeylBasis.lean",
+          "sha256": "80a2980288e53c2ed9bf475ae62d7ad1bdbc6fa3a4e6aa0fb30e3fa39215a9dd"
+        },
+        {
+          "file": "VectorRows.lean",
+          "sha256": "06e9d88086402ebea8ddbf0f14ec6ccb1d348ec020a9374b9589d800b6048f70"
+        },
+        {
+          "file": "RowModel.lean",
+          "sha256": "49bde9db1d27d5f5a2620be2c44d9755bb969aff484f302a1109339a1e1e2eb5"
+        },
+        {
+          "file": "Cyclo.lean",
+          "sha256": "660c974c662ccdbc9d06f5cbcc20f9fcd1e461c63048fecddc7b1d32bf28a8b2"
+        },
+        {
+          "file": "Parity.lean",
+          "sha256": "9ba724d5106bc36212782aa63735c68404de9cddf5a321f4e5142edd1aed0740"
+        },
+        {
+          "file": "Squares.lean",
+          "sha256": "e21fea7665d9c116b7a83ddfb99d8b4eae1c475bfb933fbd43f64258def8094b"
+        },
+        {
+          "file": "TwoDirections.lean",
+          "sha256": "b11394033cf60c93c333954ecb48aeff43bd64b5bd245c60b0992e2e3027eef2"
+        }
+      ],
+      "targets": [
+        {
+          "name": "Q5.twoDirections",
+          "module": "TwoDirections",
+          "check": "Q5.twoDirections (z : Q5.State) (hu : Q5.UnitState z) (hz : Q5.Flat z) (l : Q5.V) (hl : l ≠ 0) (S : Q5.Frame l)\n  (d : Q5.F) (hd : d ≠ 0) (hg : Q5.ExactlyTwo (Q5.G S z d)) (_hk : Q5.ExactlyTwo (Q5.K S z d)) :\n  3 ≤ (Q5.join (Q5.G S z d) (Q5.K S z d)).rank",
+          "axioms": [
+            "propext",
+            "Classical.choice",
+            "Quot.sound"
+          ]
+        }
+      ]
+    }
+  ]
+}
